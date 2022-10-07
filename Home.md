@@ -13,7 +13,7 @@
 ## Project Milestones
 * Part 1
 * Part 2<br>
-[CRC Cards](wiki/CRC/)
+[CRC Cards](wiki/CRC/) <br>
 [StoryBoard](wiki/StoryBoard/)
 
 CRC cards: LucidCharts then embed as image?
