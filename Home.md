@@ -1,4 +1,4 @@
-CMPUT301Project - Team ?
+CMPUT301Project - Team 12
 
 CRC cards: LucidCharts then embed as image?
 
