@@ -16,7 +16,7 @@
 [CRC Cards](wiki/CRC/) <br>
 [StoryBoard](wiki/StoryBoard/)
 
-CRC cards: LucidCharts then embed as image?
+CRC cards: LucidCharts then embed as image? - CRC maker?
 
 Backlog: -> in projects tab
 
