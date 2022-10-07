@@ -1,7 +1,22 @@
-CMPUT301Project - Team 12
+## **CMPUT301Project - Team 12**
+
+| Name      | CCID          |
+| ----------- | ----------- |
+| Kyle Wiskel | wiskel      |
+| Name2       | ccid2       |
+| Name3       | ccid3       |
+| Name4       | ccid4       |
+| Name5       | ccid5       |
+| Name6       | ccid6       |
+
+
+## Project Milestones
+* Part 1
+* Part 2<br>
 
 CRC cards: LucidCharts then embed as image?
 
 Backlog: -> in projects tab
 
 User Interface Mockups and Storyboard Sequences: -> link, plus embed as image once done
+
