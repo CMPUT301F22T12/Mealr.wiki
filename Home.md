@@ -1,6 +1,6 @@
 CMPUT301Project - Team ?
 
-CRC cards: embed as image?
+CRC cards: LucidCharts then embed as image?
 
 Backlog: -> in projects tab
 
