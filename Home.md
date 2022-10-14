@@ -4,7 +4,7 @@
 | ----------- | ----------- |
 | Kyle Wiskel | wiskel      |
 | Youssef Ismail       | yismail       |
-| Name3       | ccid3       |
+| Yui (Juyi) Han      | juyi    |
 | Name4       | ccid4       |
 | Name5       | ccid5       |
 | Name6       | ccid6       |
