@@ -6,7 +6,7 @@
 | Youssef Ismail       | yismail       |
 | Yui (Juyi) Han      | juyi    |
 | Pushkar Sabharwal       | psabharw       |
-| Name5       | ccid5       |
+| Phillip Kluge       | kluge       |
 | Name6       | ccid6       |
 
 
