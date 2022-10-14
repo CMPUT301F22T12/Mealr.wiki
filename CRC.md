@@ -8,6 +8,7 @@
 
 # Full Image and PDF (Download if necessary):
 ### Image:
-![CMPUT 301 CRC Cards](https://user-images.githubusercontent.com/52058352/195945445-0e1792f6-6a4a-437f-a75c-e731141d2843.png)
-### PDF:
-[Project1_CRCCards.pdf](https://github.com/CMPUT301F22T12/CMPUT301Project/files/9790142/Project1_CRCCards.pdf)
+<img width="768" alt="3" src="https://github.com/CMPUT301F22T12/CMPUT301Project/blob/main/CRCCards.png">
+
+
+
