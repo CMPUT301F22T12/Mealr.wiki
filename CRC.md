@@ -6,7 +6,6 @@
 <img width="768" alt="2" src="https://user-images.githubusercontent.com/52058352/195945403-ff34c94a-1de7-4f4d-8d7f-b0b55bbb604f.png">
 <img width="768" alt="3" src="https://user-images.githubusercontent.com/52058352/195945423-f63c09ad-c834-4bc8-9948-75bbfd9f00e1.png">
 
-# Full Image (Download if necessary):
 ### Image:
 [CRC Chart PNG Link](https://github.com/CMPUT301F22T12/CMPUT301Project/blob/main/img/CRCCards.png) <br><br>
 <img width="768" alt="3" src="https://github.com/CMPUT301F22T12/CMPUT301Project/blob/main/img/CRCCards.png">
