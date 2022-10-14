@@ -11,4 +11,4 @@
 ![Group 12](https://user-images.githubusercontent.com/59630201/195762208-abdde3c4-6e26-4df1-b941-ee0174caffde.png)
 
 
-<src="https://github.com/CMPUT301F22T12/CMPUT301Project/blob/main/Storyboard-compressed.pdf">
+<im width ="960" alt="image" src="https://github.com/CMPUT301F22T12/CMPUT301Project/blob/main/Storyboard-compressed.pdf">
