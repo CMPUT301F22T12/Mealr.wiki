@@ -7,7 +7,7 @@
 | Yui (Juyi) Han      | juyi    |
 | Pushkar Sabharwal       | psabharw       |
 | Phillip Kluge       | kluge       |
-| Name6       | ccid6       |
+| Zhiyuan Yu       | zyu6       |
 
 
 ## Project Milestones
