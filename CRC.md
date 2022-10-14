@@ -8,7 +8,7 @@
 
 # Full Image (Download if necessary):
 ### Image:
-[CRC Chart PNG Link](https://github.com/CMPUT301F22T12/CMPUT301Project/blob/main/CRCCards.png) <br>
+[CRC Chart PNG Link](https://github.com/CMPUT301F22T12/CMPUT301Project/blob/main/CRCCards.png) <br><br>
 <img width="768" alt="3" src="https://github.com/CMPUT301F22T12/CMPUT301Project/blob/main/CRCCards.png">
 
 
