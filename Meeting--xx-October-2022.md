@@ -1,6 +1,6 @@
 
 Kyle Wiskel | wiskel <br>
-What did you do:. <br>
+<sub>What did you do:.<sub> <br>
 What will you do:. <br> 
 Anything blocking progress:. <br> 
 
