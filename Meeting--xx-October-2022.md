@@ -1,5 +1,3 @@
-# Meeting minutes for the first standup meeting
-
 
 ## Kyle Wiskel | wiskel
 **What did you do:**. <br>
