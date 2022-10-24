@@ -10,7 +10,7 @@
 | Zhiyuan Yu       | zyu6       |
 
 ## Meeting Minutes
-[xx Oct, 2022]('wiki/Meeting  xx Oct 2022')<br>
+[xx Oct, 2022](wiki/Meeting  xx Oct 2022)<br>
 
 ## Project Milestones
 * Part 1
