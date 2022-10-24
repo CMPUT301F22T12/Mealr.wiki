@@ -1,7 +1,7 @@
 ## Meeting minutes for the first standup meeting
 
 
-# Kyle Wiskel | wiskel
+### Kyle Wiskel | wiskel
 **What did you do:**.
 **What will you do:**. 
 **Anything blocking progress:**. 
