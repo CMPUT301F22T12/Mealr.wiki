@@ -9,6 +9,8 @@
 | Phillip Kluge       | kluge       |
 | Zhiyuan Yu       | zyu6       |
 
+## Meeting Minutes
+[xx Oct, 2022] (wiki/)<br>
 
 ## Project Milestones
 * Part 1
