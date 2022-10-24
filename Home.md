@@ -17,7 +17,7 @@
 * Part 2<br>
 [CRC Cards](wiki/CRC/) <br>
 [StoryBoard](wiki/StoryBoard/) <br>
-* Part 3
+* Part 3<br>
 [UML](wiki/UML/) <br>
 
 
