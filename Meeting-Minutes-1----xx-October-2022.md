@@ -4,14 +4,14 @@ Meeting minutes for the first standup meeting
 Start
 
 Kyle Wiskel | wiskel
-**What did you do: **. 
-**What will you do: **. 
-**Anything blocking progress: **. 
+**What did you do:**. 
+**What will you do:**. 
+**Anything blocking progress:**. 
 
 Youssef Ismail | yismail
-**What did you do: **. 
-**What will you do: **. 
-**Anything blocking progress: **. 
+**What did you do:**. 
+**What will you do:**. 
+**Anything blocking progress:**. 
 
 Yui (Juyi) Han | juyi
 **What did you do: **. 
