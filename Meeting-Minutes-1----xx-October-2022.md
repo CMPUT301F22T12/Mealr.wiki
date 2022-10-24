@@ -1,5 +1,4 @@
-## # Meeting minutes for the first standup meeting
-
+## Meeting minutes for the first standup meeting
 
 
 # Kyle Wiskel | wiskel
