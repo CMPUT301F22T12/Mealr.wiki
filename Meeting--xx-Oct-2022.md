@@ -1,5 +1,5 @@
 
-**-Kyle Wiskel | wiskel**<br>
+** -Kyle Wiskel | wiskel**<br>
 What did you do:. <br>
 What will you do:. <br> 
 Anything blocking progress:. <br> 
