@@ -2,7 +2,7 @@
 
 
 ## Kyle Wiskel | wiskel
-**What did you do:**.
+**What did you do:**.<br>
 **What will you do:**. 
 **Anything blocking progress:**. 
 
