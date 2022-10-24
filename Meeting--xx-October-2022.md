@@ -9,22 +9,22 @@ What did you do:. <br>
 What will you do:. <br> 
 Anything blocking progress:. <br>
 
-Yui (Juyi) Han | juyi <br>
+**Yui (Juyi) Han | juyi** <br>
 What did you do:. <br>
 What will you do:. <br> 
 Anything blocking progress:. <br>
 
-Pushkar Sabharwal | psabharw <br>
+**Pushkar Sabharwal | psabharw** <br>
 What did you do:. <br>
 What will you do:. <br> 
 Anything blocking progress:. <br>
 
-Phillip Kluge | kluge <br>
+**Phillip Kluge | kluge** <br>
 What did you do:. <br>
 What will you do:. <br> 
 Anything blocking progress:. <br>
 
-Zhiyuan Yu | zyu6 <br>
+**Zhiyuan Yu | zyu6** <br>
 What did you do:. <br>
 What will you do:. <br> 
 Anything blocking progress:. <br>
