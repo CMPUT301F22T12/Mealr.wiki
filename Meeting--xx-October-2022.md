@@ -1,8 +1,8 @@
 
 ### Kyle Wiskel | wiskel
 What did you do:. <br>
-**What will you do:**. <br> 
-**Anything blocking progress:**. <br> 
+What will you do:. <br> 
+Anything blocking progress:. <br> 
 
 ### Youssef Ismail | yismail
 **What did you do:**. <br>
