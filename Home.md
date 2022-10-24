@@ -16,7 +16,8 @@
 * Part 1
 * Part 2<br>
 [CRC Cards](wiki/CRC/) <br>
-[StoryBoard](wiki/StoryBoard/)
+[StoryBoard](wiki/StoryBoard/) <br>
+* Part 3
 
 
 
