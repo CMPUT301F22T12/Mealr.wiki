@@ -1,32 +1,32 @@
-## Meeting minutes for the first standup meeting
+# Meeting minutes for the first standup meeting
 
 
-### Kyle Wiskel | wiskel
+## Kyle Wiskel | wiskel
 **What did you do:**.
 **What will you do:**. 
 **Anything blocking progress:**. 
 
-# Youssef Ismail | yismail
+## Youssef Ismail | yismail
 **What did you do:**. 
 **What will you do:**. 
 **Anything blocking progress:**. 
 
-# Yui (Juyi) Han | juyi
+## Yui (Juyi) Han | juyi
 **What did you do:**. 
 **What will you do:**. 
 **Anything blocking progress:**. 
 
-# Pushkar Sabharwal | psabharw
+## Pushkar Sabharwal | psabharw
 **What did you do:**. 
 **What will you do:**. 
 **Anything blocking progress:**. 
 
-# Phillip Kluge | kluge
+## Phillip Kluge | kluge
 **What did you do:**. 
 **What will you do:**. 
 **Anything blocking progress:**. 
 
-# Zhiyuan Yu | zyu6
+## Zhiyuan Yu | zyu6
 **What did you do:**. 
 **What will you do:**. 
 **Anything blocking progress:**. 
