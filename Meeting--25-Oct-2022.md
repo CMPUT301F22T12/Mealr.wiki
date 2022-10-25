@@ -1,19 +1,19 @@
 Attendance: Phillip, Youssef, Kyle, Yui, Zhiyuan
 
 **- Kyle Wiskel | wiskel**<br>
-What did you do:. modified CRC cards, modified wiki, started UML <br>
-What will you do:. upload photos on Firebase, finish UML and CRC cards <br>
-Anything blocking progress:. no
+What did you do: modified CRC cards, modified wiki, started UML <br>
+What will you do: upload photos on Firebase, finish UML and CRC cards <br>
+Anything blocking progress: no
 
 **- Youssef Ismail | yismail**<br>
-What did you do:. nagivation bar for switching between activities such as Ingredients, Recipe, etc <br> 
-What will you do:. finish user stories for recipe to allow adding and deleting ingredients within a recipe, add firebase controller for recipe <br> 
-Anything blocking progress:. no <br> 
+What did you do: nagivation bar for switching between activities such as Ingredients, Recipe, etc <br> 
+What will you do: finish user stories for recipe to allow adding and deleting ingredients within a recipe, add firebase controller for recipe <br> 
+Anything blocking progress: no <br> 
 
 **- Yui (Juyi) Han | juyi** <br>
-What did you do:. <br> Ingredient class, CustomList class, ingredient listview layout
-What will you do:. <br> finish view/edit function for ingredients
-Anything blocking progress:. <br> no
+What did you do: Ingredient class, CustomList class, ingredient listview layout <br> 
+What will you do: finish view/edit function for ingredients <br> 
+Anything blocking progress: no <br> 
 
 **- Pushkar Sabharwal | psabharw** <br>
 What did you do:. <br>
@@ -21,9 +21,9 @@ What will you do:. <br>
 Anything blocking progress:. <br>
 
 **- Phillip Kluge | kluge** <br>
-What did you do:. <br> Ingredients controller class to connect to firebase for add and delete ingredients
-What will you do:. <br> finish add and delete function for ingredients
-Anything blocking progress:. <br> no
+What did you do: Ingredients controller class to connect to firebase for add and delete ingredients <br> 
+What will you do: finish add and delete function for ingredients <br> 
+Anything blocking progress: no <br> 
 
 **- Zhiyuan Yu | zyu6** <br>
 What did you do:. <br> UML updates
