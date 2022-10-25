@@ -2,7 +2,7 @@ Attendance: Phillip, Youssef, Kyle, Yui, Zhiyuan
 
 **- Kyle Wiskel | wiskel**<br>
 What did you do:. <br> modified CRC cards, modified wiki, started UML
-What will you do:. <br> upload photos on Firebase, finish UML and CRC cards
+What will you do:. <br> upload photos on Firebase, finish UML and CRC cards <br>
 Anything blocking progress:. <br> no
 
 **- Youssef Ismail | yismail**<br>
