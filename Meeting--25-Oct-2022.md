@@ -26,9 +26,9 @@ What will you do: finish add and delete function for ingredients <br>
 Anything blocking progress: no <br> 
 
 **- Zhiyuan Yu | zyu6** <br>
-What did you do:. <br> UML updates
-What will you do:. <br> work on UML with Kyle
-Anything blocking progress:. <br> no
+What did you do: UML updates <br> 
+What will you do: work on UML with Kyle <br> 
+Anything blocking progress: no <br> 
 
 To finish by next meeting: 
 - add, delete, edit for ingredients
