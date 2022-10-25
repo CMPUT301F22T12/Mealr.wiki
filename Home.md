@@ -15,7 +15,7 @@
 ## Project Milestones
 * Part 1
 * Part 2<br>
-[CRC Cards](wiki/CRCCardsPart2/) <br>
+[CRC Cards - OLD](wiki/CRCCardsPart2/) <br>
 [StoryBoard](wiki/StoryBoardPart2/) <br>
 * Part 3<br>
 [UML Diagram](wiki/UMLPart3/) <br>
