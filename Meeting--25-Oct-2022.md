@@ -15,11 +15,6 @@ What did you do: Ingredient class, CustomList class, ingredient listview layout 
 What will you do: finish view/edit function for ingredients <br> 
 Anything blocking progress: no <br> 
 
-**- Pushkar Sabharwal | psabharw** <br>
-What did you do:. <br>
-What will you do:. <br> 
-Anything blocking progress:. <br>
-
 **- Phillip Kluge | kluge** <br>
 What did you do: Ingredients controller class to connect to firebase for add and delete ingredients <br> 
 What will you do: finish add and delete function for ingredients <br> 
