@@ -30,6 +30,11 @@ What did you do: UML updates <br>
 What will you do: work on UML with Kyle <br> 
 Anything blocking progress: no <br> 
 
+**- Pushkar Sabharwal | psabharw** <br>
+What did you do: Add/Edit Recipes <br> 
+What will you do: Finish Add/Edit/Delete Recipes and work on MealPlan <br> 
+Anything blocking progress: no <br> 
+
 To finish by next meeting: 
 - add, delete, edit for ingredients
 - add and modify recipes
