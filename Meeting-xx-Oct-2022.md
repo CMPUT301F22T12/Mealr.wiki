@@ -31,9 +31,6 @@ What will you do:   <br>
 Anything blocking progress: <br> 
 
 To finish by next meeting: 
-- add, delete, edit for ingredients
-- add and modify recipes
-- update UML and CRC cards
 
 
 Tentative date of next meeting:  2022
