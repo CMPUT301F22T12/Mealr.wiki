@@ -12,6 +12,7 @@
 ## Meeting Minutes
 [25 Oct, 2022](<wiki/Meeting  25 Oct 2022/>)<br>
 [27 Oct, 2022](<wiki/Meeting 27 Oct 2022/>)<br>
+[01 Nov, 2022](<wiki/Meeting 01 Nov 2022/>)<br>
 
 
 ## Project Milestones
