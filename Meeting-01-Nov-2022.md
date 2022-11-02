@@ -1,4 +1,4 @@
-Attendance: 
+Attendance: everyone
 
 Completed stories: 
 
@@ -13,8 +13,8 @@ What will you do: Testing help <br>
 Anything blocking progress: <br>
 
 - Yui (Juyi) Han | juyi<br>
-What did you do: Ingredient Spinner and Ingredient Java Docs<br>
-What will you do: Storyboard <br>
+What did you do: Ingredient Spinners and Ingredient Java Docs<br>
+What will you do: Storyboard, Javadocs <br>
 Anything blocking progress: No Blockers.<br>
 
 - Phillip Kluge | kluge<br>
@@ -35,7 +35,7 @@ What will you do: Add a confirmation dialog<br>
 Anything blocking progress: Any blockers. <br>
 
 
-To finish by next meeting:
+Task for next meeting:
 JavaDocs, Testing, Storyboard, 
 
 Tentative date of next meeting: November 3, 2022
