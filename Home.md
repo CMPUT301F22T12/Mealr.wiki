@@ -20,7 +20,7 @@
 * Part 1
 * Part 2<br>
 [CRC Cards - OLD](wiki/CRCCardsPart2/) <br>
-[StoryBoard](wiki/StoryBoardPart2/) <br>
+[StoryBoard - OLD](wiki/StoryBoardPart2/) <br>
 * Part 3<br>
 [UML Diagram](wiki/UMLPart3/) <br>
 [StoryBoard](wiki/StoryBoardPart3/)
