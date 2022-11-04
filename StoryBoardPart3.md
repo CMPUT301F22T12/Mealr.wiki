@@ -1,5 +1,5 @@
 ### Storyboard for Part 3
-
+***EDIT for note: please use the link to view Figma if you can't read the giant picture
 [Figma](https://www.figma.com/file/iDBhUfUOuAwq0Er0Xzsp8k/Storyboard?node-id=7%3A509)
 ![Group 96](https://user-images.githubusercontent.com/77706312/200082367-1db42bc6-cf6e-4159-bddc-82bc33c8c1d3.png)
 
