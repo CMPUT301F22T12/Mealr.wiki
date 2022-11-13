@@ -13,8 +13,8 @@ What will you do:  Photograph for recipe, pop for activities<br>
 Anything blocking progress: No<br>
 
 - Yui (Juyi) Han | juyi<br>
-What did you do: Ingredient Spinners<br>
-What will you do:  Javadocs, UI mockups<br>
+What did you do: Ingredient Spinners, a bunch of Javadocs<br>
+What will you do: more Javadocs, UI mockups<br>
 Anything blocking progress: No<br>
 
 - Phillip Kluge | kluge<br>
