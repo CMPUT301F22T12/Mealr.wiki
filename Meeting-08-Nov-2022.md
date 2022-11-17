@@ -3,7 +3,7 @@ Completed stories:  <br>
 
 - Kyle Wiskel | wiskel <br>
 What did you do:  <br>
-What will you do: Firebase for Ingredient + Recipe Spinnrs<br>
+What will you do: Firebase for Ingredient + Recipe Spinners<br>
 Anything blocking progress: waiting on Spinners to be completed <br>
 
 - Youssef Ismail | yismail<br>
