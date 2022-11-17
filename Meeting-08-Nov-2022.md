@@ -36,4 +36,4 @@ Anything blocking progress:  <br>
 
 Task for next meeting: 
 
-Tentative date of next meeting: November 22, 2022
+Tentative date of next meeting: November 15, 2022
