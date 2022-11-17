@@ -29,7 +29,7 @@ Anything blocking progress: <br>
 
 
 - Pushkar Sabharwal | psabharw <br>
-What did you do:  br>
+What did you do:  <br>
 What will you do: <br>
 Anything blocking progress:  <br>
 
