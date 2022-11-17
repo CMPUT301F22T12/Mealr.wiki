@@ -12,13 +12,13 @@ What will you do:  <br>
 Anything blocking progress: <br>
 
 - Yui (Juyi) Han | juyi<br>
-What did you do: s<br>
+What did you do: <br>
 What will you do: <br>
 Anything blocking progress: <br>
 
 - Phillip Kluge | kluge<br>
 What did you do: <br>
-What will you do: s <br>
+What will you do:  <br>
 Anything blocking progress: <br>
 
 
