@@ -2,8 +2,8 @@ Attendance: <br>
 Completed stories: <br>
 
 - Kyle Wiskel | wiskel <br>
-What did you do:  <br>
-What will you do: <br>
+What did you do:  Finished implementing Ingredien + Recipe spinners with Firebase <br>
+What will you do: Nothing until demo <br>
 Anything blocking progress: <br>
 
 - Youssef Ismail | yismail<br>
