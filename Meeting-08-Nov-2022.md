@@ -7,8 +7,8 @@ What will you do: Firebase for Ingredient + Recipe Spinners<br>
 Anything blocking progress: waiting on Spinners to be completed <br>
 
 - Youssef Ismail | yismail<br>
-What did you do: <br>
-What will you do:  <br>
+What did you do: Refactor Ingredients 2 Fragments
+What will you do:  Add Ingredients to Recipes
 Anything blocking progress: <br>
 
 - Yui (Juyi) Han | juyi<br>
