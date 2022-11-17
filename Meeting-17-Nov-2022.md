@@ -1,4 +1,4 @@
-Attendance: 
+Attendance: <br> 
 Completed stories: 
 
 - Kyle Wiskel | wiskel <br>
