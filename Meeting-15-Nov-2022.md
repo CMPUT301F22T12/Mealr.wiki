@@ -12,8 +12,8 @@ What will you do: Support team where needed<br>
 Anything blocking progress: <br>
 
 - Yui (Juyi) Han | juyi<br>
-What did you do: <br>
-What will you do: <br>
+What did you do: Finished adding user customizable spinners in ingredients and associated javadocs<br>
+What will you do: Basic meal plan activities starting with setting up the associated classes <br>
 Anything blocking progress: <br>
 
 - Phillip Kluge | kluge<br>
