@@ -1,5 +1,5 @@
 Attendance: <br> 
-Completed stories: 
+Completed stories:  <br>
 
 - Kyle Wiskel | wiskel <br>
 What did you do:  <br>
