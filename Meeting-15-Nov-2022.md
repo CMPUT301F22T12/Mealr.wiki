@@ -18,7 +18,7 @@ Anything blocking progress: <br>
 
 - Phillip Kluge | kluge<br>
 What did you do: <br>
-What will you do:  Help out where needed and continue work on meal plan scaling <br>
+What will you do:  Help out where needed and start work on meal plan scaling <br>
 Anything blocking progress: <br>
 
 
