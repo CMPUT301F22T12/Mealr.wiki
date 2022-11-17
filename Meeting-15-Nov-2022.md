@@ -13,7 +13,7 @@ Anything blocking progress: <br>
 
 - Yui (Juyi) Han | juyi<br>
 What did you do: Finished adding user customizable spinners in ingredients and associated javadocs<br>
-What will you do: Basic meal plan activities starting with setting up the associated classes <br>
+What will you do: Basic meal plan activities starting with setting up the associated classes, won't be completed by the demo <br>
 Anything blocking progress: <br>
 
 - Phillip Kluge | kluge<br>
