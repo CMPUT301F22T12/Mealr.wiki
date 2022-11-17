@@ -17,8 +17,8 @@ What will you do: finish adding user custom values and associated javadocs<br>
 Anything blocking progress: a bug about fragment not having context<br>
 
 - Phillip Kluge | kluge<br>
-What did you do: <br>
-What will you do:  <br>
+What did you do: Ingredient and firestore datatype bug fixes<br>
+What will you do: Help with spinner values in ingredients and recipes <br>
 Anything blocking progress: <br>
 
 
