@@ -7,8 +7,8 @@ What will you do: Nothing until demo <br>
 Anything blocking progress: <br>
 
 - Youssef Ismail | yismail<br>
-What did you do: <br>
-What will you do:  <br>
+What did you do: Add Ingredients 2 Recipes<br>
+What will you do: Support team where needed<br>
 Anything blocking progress: <br>
 
 - Yui (Juyi) Han | juyi<br>
