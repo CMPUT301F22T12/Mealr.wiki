@@ -2,7 +2,7 @@ Attendance: <br>
 Completed stories: <br>
 
 - Kyle Wiskel | wiskel <br>
-What did you do:  Finished implementing Ingredient + Recipe spinners with Firebase <br>
+What did you do:  Finished implementing Ingredient + Recipe spinners with Firebase + small fixes throughout <br>
 What will you do: Nothing until demo <br>
 Anything blocking progress: <br>
 
