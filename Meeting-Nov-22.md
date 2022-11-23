@@ -29,8 +29,8 @@ Anything blocking progress: <br>
 
 
 - Pushkar Sabharwal | psabharw <br>
-What did you do:  <br>
-What will you do: <br>
+What did you do:  Added animation for switching between different pages<br>
+What will you do: Work on getting the animation working for add/edit fragment pop up<br>
 Anything blocking progress:  <br>
 
 
