@@ -12,13 +12,13 @@ What will you do: Support where needed<br>
 Anything blocking progress: none<br>
 
 - Yui (Juyi) Han | juyi<br>
-What did you do: <br>
-What will you do: <br>
-Anything blocking progress: <br>
+What did you do: added meal plan basics (add edit delete) <br>
+What will you do: add meal plan layout to display its own ingredients and recipes<br>
+Anything blocking progress: no <br>
 
 - Phillip Kluge | kluge<br>
 What did you do: <br>
-What will you do:  <br>
+What will you do:  date checking for meal plan to ensure end date must be after start date<br>
 Anything blocking progress: <br>
 
 
