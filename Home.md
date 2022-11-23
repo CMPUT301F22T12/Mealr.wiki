@@ -16,7 +16,6 @@
 [03 Nov, 2022](<wiki/Meeting 03 Nov 2022/>)<br>
 [08 Nov, 2022](<wiki/Meeting 08 Nov 2022/>)<br>
 [15 Nov, 2022](<wiki/Meeting 15 Nov 2022/>)<br>
-[17 Nov, 2022](<wiki/Meeting 17 Nov 2022/>)<br>
 [22 Nov, 2022](<wiki/Meeting 22 Nov 2022/>)<br>
 
 ## Project Milestones
