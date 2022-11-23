@@ -23,8 +23,8 @@ Anything blocking progress: <br>
 
 
 - Zhiyuan Yu | zyu6<br>
-What did you do: <br>
-What will you do:<br>
+What did you do: part of the unit test and null pointer bugs from the Yui branch
+What will you do: the unit test of the shopping list and meal plan  
 Anything blocking progress: <br>
 
 
