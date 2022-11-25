@@ -26,7 +26,9 @@
 * Part 3<br>
 [UML Diagram](wiki/UMLPart3/) <br>
 [StoryBoard](wiki/StoryBoardPart3/)
-
+* Part 4<br>
+[UML Diagram](wiki/UMLPart4/) <br>
+[StoryBoard](wiki/StoryBoardPart4/)
 
 
 
