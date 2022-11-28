@@ -8,8 +8,8 @@ Anything blocking progress: Meal Plan <br>
 
 - Youssef Ismail | yismail<br>
 What did you do: Nothing. <br>
-What will you do: TODO <br>
-Anything blocking progress: N/A <br>
+What will you do: Recipe Intent Testing, <br>
+Anything blocking progress: Meal plan done <br>
 
 - Yui (Juyi) Han | juyi<br>
 What did you do: continued working on meal plan, disabled adding ingredients and recipes that are not in storage to meal plan, fixed some issues with deletion and Add/Edit fragment <br>
