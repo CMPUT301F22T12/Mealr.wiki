@@ -17,9 +17,9 @@ What will you do: Basic meal plan activities starting with setting up the associ
 Anything blocking progress: <br>
 
 - Phillip Kluge | kluge<br>
-What did you do: <br>
+What did you do: N/A <br>
 What will you do:  Help out where needed and start work on meal plan scaling <br>
-Anything blocking progress: <br>
+Anything blocking progress: N/A <br>
 
 
 - Zhiyuan Yu | zyu6<br>
