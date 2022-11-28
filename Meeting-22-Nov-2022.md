@@ -17,7 +17,7 @@ What will you do: add meal plan layout to display its own ingredients and recipe
 Anything blocking progress: no <br>
 
 - Phillip Kluge | kluge<br>
-What did you do: <br>
+What did you do: N/A <br>
 What will you do:  date checking for meal plan to ensure end date must be after start date<br>
 Anything blocking progress: N/A<br>
 
