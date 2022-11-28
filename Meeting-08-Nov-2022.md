@@ -29,9 +29,9 @@ Anything blocking progress: no <br>
 
 
 - Pushkar Sabharwal | psabharw <br>
-What did you do:  <br>
-What will you do: <br>
-Anything blocking progress:  <br>
+What did you do: N/A <br>
+What will you do: Nothing <br>
+Anything blocking progress: no <br>
 
 
 Task for next meeting: 
