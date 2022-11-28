@@ -23,9 +23,9 @@ Anything blocking progress: <br>
 
 
 - Zhiyuan Yu | zyu6<br>
-What did you do: <br>
-What will you do:<br>
-Anything blocking progress: <br>
+What did you do: N/A <br>
+What will you do: N/A <br>
+Anything blocking progress: no <br>
 
 
 - Pushkar Sabharwal | psabharw <br>
